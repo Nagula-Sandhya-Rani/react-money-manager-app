@@ -1,0 +1,32 @@
+.transaction-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #d7dfe9;
+  border-top: none;
+  padding: 15px;
+}
+
+.transaction-row p {
+  width: 25%;
+}
+
+.delete-btn {
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.delete-image {
+  width: 20px;
+}
+
+@media screen and (max-width: 768px) {
+  .transaction-row {
+    padding: 10px;
+  }
+
+  .transaction-row p {
+    font-size: 12px;
+  }
+}

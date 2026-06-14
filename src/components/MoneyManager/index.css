@@ -1,0 +1,86 @@
+.money-manager-container {
+  min-height: 100vh;
+  padding: 40px;
+  font-family: 'Roboto';
+}
+
+.header-card {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/money-manager/money-manager-bg.png');
+  background-size: cover;
+  padding: 30px;
+  border-radius: 20px;
+}
+
+.heading {
+  color: #1e293b;
+}
+
+.welcome-text {
+  color: #475569;
+}
+
+.welcome-text span {
+  color: #0b69ff;
+  font-weight: bold;
+}
+
+.bottom-section {
+  display: flex;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.transaction-card,
+.history-card {
+  width: 50%;
+  border: 1px solid #d7dfe9;
+  border-radius: 10px;
+  padding: 25px;
+}
+
+.card-heading {
+  margin-bottom: 20px;
+}
+
+.input {
+  width: 100%;
+  height: 40px;
+  margin-top: 8px;
+  margin-bottom: 15px;
+  padding-left: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+}
+
+.add-btn {
+  background-color: #0b69ff;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.transaction-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.transaction-header {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid #d7dfe9;
+  padding: 15px;
+  font-weight: bold;
+}
+
+@media screen and (max-width: 768px) {
+  .bottom-section {
+    flex-direction: column;
+  }
+
+  .transaction-card,
+  .history-card {
+    width: 100%;
+  }
+}

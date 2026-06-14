@@ -1,0 +1,40 @@
+.money-details-container {
+  display: flex;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.money-card {
+  width: 33%;
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.balance {
+  background-color: #ecfccb;
+}
+
+.income {
+  background-color: #cffafe;
+}
+
+.expenses {
+  background-color: #ede9fe;
+}
+
+.money-image {
+  width: 60px;
+  margin-right: 15px;
+}
+
+@media screen and (max-width: 768px) {
+  .money-details-container {
+    flex-direction: column;
+  }
+
+  .money-card {
+    width: 100%;
+  }
+}
